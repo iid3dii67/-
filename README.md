@@ -203,6 +203,30 @@
 
 ---
 
+### ERD (Entity Relationship Diagram)
+
+- User (회원)
+    - id (PK)
+    - email
+    - password
+    - name
+    - createdAt
+
+- Calendar (캘린더)
+    - id (PK)
+    - user_id (FK)
+    - name
+    - description
+    - createdAt
+
+- Event (일정)
+    - id (PK)
+    - calendar_id (FK)
+    - title
+    - content
+    - startDateTime
+    - endDateTime
+    - location
 
 
 
